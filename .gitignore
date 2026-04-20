@@ -1,0 +1,68 @@
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+*.exe~
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backend
+backend/app/           # Python FastAPI version (deprecated)
+*.db                  # SQLite databases
+*.db-journal
+*.log
+
+# Storage (user data - video files, thumbnails, etc)
+storage/
+backend/storage/
+
+# Cookies (credentials)
+cookies/
+backend/cookies/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node (frontend build)
+front/node_modules/
+front/dist/
+front/.vite/
+front/build/
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+*.egg-info/
+.env
+
+# Test files
+test/
+test_*.py
+test_*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+/browser             # browser extension cache file (not a directory)
+
+# Project specific
+.firerawlc/
+.firecrawl/
